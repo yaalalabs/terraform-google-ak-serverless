@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-google-ak-serverless`](https://github.com/open-agent-kernel/terraform-google-ak-serverless); registry source `open-agent-kernel/ak-serverless/google`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - GCP Serverless Module
 
 A comprehensive Terraform module for deploying serverless applications on GCP using Cloud Run with scale-to-zero capability, API Gateway, and optional state management with Memorystore Redis or Firestore.
